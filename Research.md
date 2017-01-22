@@ -5,6 +5,7 @@
 
 ##Tech
 * Stream processing
-
+* Focus on messaging for interoperability
+* Broken down into discrete services
 
 ##Sources
