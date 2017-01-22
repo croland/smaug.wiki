@@ -2,6 +2,7 @@
 ##Reqs
 * React to real-time signals
 * Manage book
+* Enter option strategies
 
 ##Tech
 * Stream processing
