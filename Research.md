@@ -7,6 +7,7 @@ This is just a dumping ground at the moment and will be broken out into differen
 * Pull in data
 * Scan for opportunities
 * Optimize execution based on current book
+* Ability to integrate with multiple brokers
 
 ##Tech
 * Stream processing
