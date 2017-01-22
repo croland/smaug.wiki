@@ -1,5 +1,6 @@
 This is just a dumping ground at the moment and will be broken out into different pages
 
+
 ##Reqs
 * React to real-time signals
 * Manage book
@@ -13,5 +14,6 @@ This is just a dumping ground at the moment and will be broken out into differen
 * Stream processing
 * Focus on messaging for interoperability
 * Broken down into discrete services
+* Standardized event serialization
 
 ##Sources
