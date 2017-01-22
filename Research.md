@@ -1,8 +1,10 @@
+This is just a dumping ground at the moment and will be broken out into different pages
 
 ##Reqs
 * React to real-time signals
 * Manage book
 * Enter option strategies
+* Pull in data
 
 ##Tech
 * Stream processing
