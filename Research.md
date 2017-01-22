@@ -1,6 +1,7 @@
 This is just a dumping ground at the moment and will be broken out into different pages
 
-
+Taking an industry approach to trading platforms regarding messaging and processing information
+ 
 ##Reqs
 * React to real-time signals
 * Manage book
