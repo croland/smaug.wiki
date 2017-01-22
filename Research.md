@@ -1,7 +1,7 @@
 
 ##Reqs
-*React to real-time signals
-*Manage book
+* React to real-time signals
+* Manage book
 
 ##Tech
-*Stream processing
+* Stream processing
