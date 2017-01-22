@@ -5,6 +5,8 @@ This is just a dumping ground at the moment and will be broken out into differen
 * Manage book
 * Enter option strategies
 * Pull in data
+* Scan for opportunities
+* Optimize execution based on current book
 
 ##Tech
 * Stream processing
