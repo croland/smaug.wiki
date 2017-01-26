@@ -17,4 +17,6 @@ Taking an industry approach to trading platforms regarding messaging and process
 * Broken down into discrete services
 * Standardized event serialization
 
-##Sources
+##Sources and links
+http://bluemountaincapital.github.io/Deedle/
+https://fslab.org/
