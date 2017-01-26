@@ -18,5 +18,5 @@ Taking an industry approach to trading platforms regarding messaging and process
 * Standardized event serialization
 
 ##Sources and links
-http://bluemountaincapital.github.io/Deedle/
-https://fslab.org/
+1. http://bluemountaincapital.github.io/Deedle/
+2. https://fslab.org/
